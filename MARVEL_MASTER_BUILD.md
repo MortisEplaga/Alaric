@@ -452,3 +452,5 @@
 - Псионика: `MARVEL_PSIONICS.md`
 - Школы магии: `MARVEL_MAGIC.md`
 - Механика взаимодействий: `MARVEL_INTERACTIONS.md`
+- Матчапы и оценка шансов: `MARVEL_MATCHUPS.md`
+- Охота, вторая пятёрка и команды: `MARVEL_MATCHUPS_II.md`
